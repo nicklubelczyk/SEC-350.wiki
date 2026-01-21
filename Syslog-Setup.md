@@ -37,3 +37,17 @@ sudo firewall-cmd --list-all
 
 ### Verify listening ports
 sudo ss -tuln | grep 514
+
+## Important Client Setup
+### Install rsyslog
+sudo dnf install rsyslog
+
+sudo systemctl enable rsyslog
+
+sudo systemctl start rsyslog
+
+sudo systemctl status rsyslog
+### Configure Client
+sudo vi /etc/rsyslog.d/sec350.conf
+
+user.notice @LOG SERVER IP
