@@ -1,1 +1,5 @@
-![Diagram](https://i.imgur.com/ErsW49e.png)
+## Simple Diagram of my Current Network
+![Diagram](https://imgur.com/1c8yksn.png)
+* DMZ Network Gateway - 172.16.50.2
+* LAN Network Gateway - 172.16.150.2
+* Class WAN Network Gateway -
