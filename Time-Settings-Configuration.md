@@ -1,5 +1,5 @@
 ## Linux (Ubuntu/Rocky) Default Time Scheme
-The default scheme for the date/time in rsyslog on both Ubuntu and Rocky linux is MON DAY HH:MM:SSS. Importantly, this scheme does not include year and timezone.
+The default scheme for the date/time in rsyslog on both Ubuntu and Rocky linux is `MON DAY HH:MM:SS`. Importantly, this scheme does not include year and timezone.
 ## How to Enable High-Precision Timestamps
 High Precision Timestamps attach more information pertaining to the date and time of an event when it is logged. Without this, the logs may not include years, timezone, or milliseconds in the timestamps. Enabling this is extremely helpful for sysadmin!
 ### Ubuntu / Debian Systems
