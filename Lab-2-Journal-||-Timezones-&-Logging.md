@@ -45,7 +45,7 @@ This goes on the machine that you want to get logs of.
 3. Don't forget to restart rsyslog
 	
 			sudo systemctl restart rsyslog
-
+> In order to forward events from clients to this server pc, like authentication logs, check the section about about Authpriv!
 ## How To Foward Auth Events From VyOS
 
 		configure
