@@ -96,3 +96,9 @@ set service dns forwarding allow-from 172.16.50.0/29
 commit
 
 save
+### Changing a Password on VyOS
+		configure
+		set system login user vyos authentication plaintext-password PASSWORD
+		commit
+		save
+		exit
