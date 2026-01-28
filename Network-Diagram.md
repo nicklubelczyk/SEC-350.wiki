@@ -1,5 +1,8 @@
 ## Week 2
 ![alt](https://i.imgur.com/0DPzasO.png)
+* DMZ Network Gateway - 172.16.50.2
+* LAN Network Gateway - 172.16.150.2
+* Class WAN Network Gateway - 10.0.17.2
 
 ## Week 1
 ![Diagram](https://i.imgur.com/CvKpjB6.png)
