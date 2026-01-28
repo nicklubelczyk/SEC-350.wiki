@@ -1,3 +1,4 @@
+## 
 ### Changing a Password on VyOS
 		configure
 		set system login user vyos authentication plaintext-password PASSWORD
