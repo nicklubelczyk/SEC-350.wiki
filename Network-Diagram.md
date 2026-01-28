@@ -1,5 +1,5 @@
 ## Week 2
-
+![alt](https://i.imgur.com/0DPzasO.png)
 
 ## Week 1
 ![Diagram](https://i.imgur.com/CvKpjB6.png)
