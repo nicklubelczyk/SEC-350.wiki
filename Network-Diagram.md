@@ -1,5 +1,6 @@
 ## Week 1
 ![Diagram](https://i.imgur.com/CvKpjB6.png)
+>web01 and log01 are Rocky Linux, fw01 is VyOS, and rw01 is Ubuntu
 * DMZ Network Gateway - 172.16.50.2
 * LAN Network Gateway - 172.16.150.2
 * Class WAN Network Gateway - 10.0.17.2
