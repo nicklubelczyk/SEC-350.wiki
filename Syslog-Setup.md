@@ -51,3 +51,35 @@ sudo systemctl status rsyslog
 sudo vi /etc/rsyslog.d/sec350.conf
 
 user.notice @LOG SERVER IP
+
+
+## How to Log Authpriv Messages on Linux
+This goes on the machine that you want to get logs of.
+
+ 1. Create the rsyslog config
+
+		sudo nano /etc/rsyslog.d/sec350.conf
+2. Add this forwarding rule to it
+		
+		authpriv.* @172.16.50.5
+3. Don't forget to restart rsyslog
+
+		sudo systemctl restart rsyslog
+
+## How to Add a Drop In File Config
+1. Recomment the basic UDP and TCP reception found in `sudo nano /etc/rsyslog.conf`
+
+		# Provides UDP syslog reception
+		#module(load="imudp")
+		#input(type="imudp" port="514")
+
+		# Provides TCP syslog reception
+		#module(load="imtcp")
+		#input(type="imtcp" port="514")
+2. Download our configuration
+		
+		cd /etc/rsyslog.d
+		sudo wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf
+3. Don't forget to restart rsyslog
+	
+			sudo systemctl restart rsyslog
