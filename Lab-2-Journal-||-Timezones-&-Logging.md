@@ -16,8 +16,7 @@ These are machines you are planning to connect to from the previous machine
 		
 		ssh-copy-id USERNAME@IP.ADDR
 ## How to Log Authpriv Messages on Linux
-### Client System
-This is the machine that you want sto get logs of
+This goes on the machine that you want to get logs of.
 
  1. Create the rsyslog config
 
@@ -28,3 +27,34 @@ This is the machine that you want sto get logs of
 3. Don't forget to restart rsyslog
 
 		sudo systemctl restart rsyslog
+
+## How to Add a Drop In File Config
+1. Recomment the basic UDP and TCP reception found in `sudo nano /etc/rsyslog.conf`
+
+		# Provides UDP syslog reception
+		#module(load="imudp")
+		#input(type="imudp" port="514")
+
+		# Provides TCP syslog reception
+		#module(load="imtcp")
+		#input(type="imtcp" port="514")
+2. Download our configuration
+		
+		cd /etc/rsyslog.d
+		sudo wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf
+3. Don't forget to restart rsyslog
+	
+			sudo systemctl restart rsyslog
+
+## How To Foward Auth Events From VyOS
+
+		configure
+		set system syslog remote 172.16.50.5 facility authpriv level infocommit
+		save
+## Troubleshooting
+
+ - Configure your network interface in hardware before you start setting up the machine, why did I forget that!
+ - Do **NOT** put the configuration of logging auth events on the log machine itself, it will create a logging loop that will flood your logs and fill up your drive space. It goes on a remote pc!
+ - Think something's not working? Remember to restart the service!
+ - If you aren't able to get logs, your firewall might be blocking it. Add the port 514 to your firewall, look back to week 1 for instructions on how to do that!
+ - Be sure you set the correct  username and hostname for the SSH key, it has to match the machine!
