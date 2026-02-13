@@ -1,5 +1,5 @@
 ## Week 3
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/sk9Y4v1" data-context="false" ><a href="//imgur.com/a/sk9Y4v1"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+[img]https://i.imgur.com/M7QiOSn.png[/img]
 * DMZ Network Gateway - 172.16.50.2
 * LAN Network Gateway - 172.16.150.2
 * Class WAN Network Gateway - 10.0.17.2
