@@ -1,6 +1,6 @@
 ## Week 3
 
-![alt](https://i.imgur.com/M7QiOSn.png)
+![alt](https://i.imgur.com/owuVYWY.png)
 
 * DMZ Network Gateway - 172.16.50.2
 * LAN Network Gateway - 172.16.150.2
