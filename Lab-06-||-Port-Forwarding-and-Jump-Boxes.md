@@ -13,7 +13,7 @@ Write this in the file:
 		  version: 2
 		  renderer: networkd
 		  
-                  ethernets:
+                 ethernets:
 		    ens18:
 	              dhcp4: false
 	              addresses:
